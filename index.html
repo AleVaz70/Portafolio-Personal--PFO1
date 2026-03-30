@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- REQUERIMIENTO: Vínculo al archivo CSS en "css/styles.css" -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- REQUERIMIENTO: Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/f27cd97a23.js" crossorigin="anonymous"></script>
+    <!-- REQUERIMIENTO: Título descriptivo -->
+    <title>Mi Portafolio Personal</title>
+</head>
+<body>
+    <!-- ========================================== -->
+    <!-- SECCIÓN HEADER: Barra de navegación fija con logo y menú hamburguesa para celular -->
+    <!-- ========================================== -->
+    <header class="topheader">
+        
+        <div class="logo">
+        <img src="img/Monograma.png" alt="Logo de Alejandra Vazquez">
+        </div>
+        
+        <!--SECCIÓN DE NAVEGACIÓN (NAV) con al menos 3 enlaces -->
+        <nav class="topnav">
+            <button class="abrir-menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="menu">
+                <li class="cerrar-menu"><i class="fa-solid fa-xmark"></i></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#tarjetas">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#peliculas">Películas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN PRINCIPAL (MAIN): Contiene todo el contenido del portafolio -->
+    <!-- ========================================== -->
+    <main>
+        
+        <!-- ========================================== -->
+        <!-- SUB-SECCIÓN SOBRE MÍ: Presentación personal con foto de perfil y descripción profesional -->
+        <!-- Mejora futura: Agregar botón para descargar CV en PDF -->
+        <!-- ========================================== -->
+        <section class="sobre-mi" id="sobre-mi">
+            <div class="perfil-info">
+                <h1>Alejandra Vazquez</h1>
+                <h3>QA Tester - Auxiliar administrativo</h3>
+            </div>
+            <div class="perfil-foto">
+                <!-- REQUERIMIENTO: Imagen con atributo alt -->
+                <img class="foto-img" src="img/Ale.png" alt="Avatar de Ale"/>
+            </div>
+            <div class="perfil-detalles">
+                <!-- REQUERIMIENTO: Párrafo descriptivo (quién eres, intereses, misión) -->
+                <p>Soy Analista QA con experiencia en pruebas funcionales y automatización. Me apasiona garantizar la calidad del software y aprender nuevas tecnologías. Mi misión es contribuir a equipos de desarrollo para entregar productos confiables y de alto rendimiento.</p>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SUB-SECCIÓN TARJETAS: Proyectos destacados organizados con Flexbox para disposición en columnas -->
+        <!-- Mejora futura: Agregar enlaces a repositorios de GitHub de cada proyecto -->
+        <!-- ========================================== -->
+        <section class="tarjetas" id="tarjetas">
+                 <h2>Mis Proyectos</h2>
+            <div class="contenedor-tarjetas">
+                <!-- Tarjeta 1 - Automatización -->
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=400&h=250&fit=crop" 
+                    alt="Pantalla con código de pruebas automatizadas">
+                    <h3>Automatización con Selenium</h3>
+                    <p>Desarrollo de un framework de pruebas automatizadas para una aplicación web utilizando Selenium WebDriver y Java. Implementación de patrones de diseño Page Object Model.</p>
+                </div>
+                <!-- Tarjeta 2 - Portafolio -->
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop" 
+                    alt="Laptop con código de desarrollo web">
+                    <h3>Portafolio Personal</h3>
+                    <p>Creación de este portafolio responsive utilizando HTML5, CSS3 y Flexbox para mostrar mis habilidades como QA y desarrolladora front-end.</p>
+                </div>
+                <!-- Tarjeta 3 adicional (opcional) -->
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" 
+                    alt="Dashboard con métricas de testing">
+                    <h3>Reportes de Testing</h3>
+                    <p>Desarrollo de dashboards interactivos para visualización de resultados de pruebas usando JavaScript y Chart.js.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SUB-SECCIÓN HABILIDADES: Clasificación de tecnologías dominadas, por aprender y hobbies -->
+        <!-- Mejora futura: Agregar niveles de experiencia con barras de progreso -->
+        <!-- ========================================== -->
+        <section class="habilidades" id="habilidades">
+            <h2 class="cont-body">Habilidades</h2>
+            <div class="listado-habilidades">
+                <div class="categoria">
+                    <h3>Tecnologías que domino</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Selenium WebDriver</li>
+                        <li>JUnit / TestNG</li>
+                    </ul>
+                </div>
+                <div class="categoria">
+                    <h3>Tecnologías por aprender</h3>
+                    <ul>
+                        <li>React.js</li>
+                        <li>Python</li>
+                        <li>Cypress</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+                <div class="categoria">
+                    <h3>Hobbies</h3>
+                    <ul>
+                        <li>Leer novelas de ciencia ficción</li>
+                        <li>Escuchar música</li>
+                        <li>Caminatas al atardecer</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- SECCIÓN PELÍCULAS: Recomendaciones personales con imagen, título y descripción -->
+        <!-- Mejora futura: Agregar enlaces a tráilers o reseñas -->
+        <!-- ========================================== -->
+        <section class="peliculas" id="peliculas">
+            <h2>Mis películas favoritas</h2>
+            <div class="contenedor-peliculas">
+                <div class="pelicula">
+                    <img src="img/inception.webp" alt="Póster de la película Inception">
+                    <h3>Inception (2010)</h3>
+                    <p>Un thriller de ciencia ficción dirigido por Christopher Nolan. Me fascina su complejidad narrativa y cómo mezcla la acción con conceptos profundos sobre los sueños y la realidad.</p>
+                </div>
+                <div class="pelicula">
+                    <img src="img/matrix.jpg" alt="Póster de la película The Matrix">
+                    <h3>The Matrix (1999)</h3>
+                    <p>Una obra maestra que revolucionó los efectos visuales y planteó preguntas filosóficas sobre la realidad que siguen vigentes hoy.</p>
+                </div>
+                <div class="pelicula">
+                    <img src="img/parasite.jpg" alt="Póster de la película Parásitos">
+                    <h3>Parásitos (2019)</h3>
+                    <p>Una crítica social brillante con un guion impecable. Me impactó cómo logra mezclar el drama, la comedia y el suspenso en una misma historia.</p>
+                </div>
+            </div>
+        </section>
+       
+        <!-- Formulario de contacto: campos obligatorios (Nombre, Apellido, Email, Teléfono) -->
+        <section class="contacto" id="contacto">
+            <h2 class="cont-body">Contacto</h2>
+    
+            <div class="contenido-contacto">
+                 <!-- Columna izquierda: Información de contacto -->
+               <div class="info-contacto">
+                    <h3><i class="fa-solid fa-address-card"></i> Información de contacto</h3>
+                    <div class="cont-info">
+                        <div class="cont-info-det">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <p class="cont-etiq">Dirección:</p>
+                            <p class="cont-etiq-text">1493 Oak Ridge LA</p>
+                        </div>
+                        <div class="cont-info-det">
+                            <i class="fa-solid fa-envelope"></i>
+                            <p class="cont-etiq">Email:</p>
+                            <p class="cont-etiq-text">ale@example.com</p>
+                        </div>
+                        <div class="cont-info-det">
+                            <i class="fa-solid fa-phone"></i>
+                            <p class="cont-etiq">Teléfono:</p>
+                            <p class="cont-etiq-text">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- Columna derecha: Formulario -->
+                <div class="formulario-contacto">
+                    <h3><i class="fa-solid fa-paper-plane"></i> Envíame un mensaje</h3>
+                    <form class="form-cont" id="form-contacto">
+                        <div class="form-cont-info">
+                            <label for="name">Nombre *</label>
+                            <input required type="text" id="name" name="name">
+                        </div>
+                        <div class="form-cont-info">
+                            <label for="apellido">Apellido *</label>
+                            <input required type="text" id="apellido" name="apellido">
+                        </div>
+                        <div class="form-cont-info">
+                            <label for="email">Email *</label>
+                            <input required type="email" id="email" name="email">
+                        </div>
+                        <div class="form-cont-info">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" >
+                        </div>
+                        <div class="form-cont-info">
+                            <label for="mens">Mensaje *</label>
+                            <textarea required name="mens" id="mens" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="form-cont-submit">
+                            <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+    
+            <!-- Redes Sociales -->
+            <nav class="red">
+                <ul class="red-social">
+                    <li>
+                        <a href="https://www.linkedin.com/in/" class="link-red" target="_blank">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/" class="link-red" target="_blank">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:ale@example.com" class="link-red">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+    </main>
+
+    <!-- ========================================== -->
+    <!-- FOOTER: Información de copyright y enlaces a redes sociales -->
+    <!-- ========================================== -->
+    <footer>
+        <p class="copyright">&copy; 2026 - A.V. - Todos los derechos reservados.</p>
+        <div class="redes-sociales">
+            <a href="https://www.linkedin.com/in/" class="link-red" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/" class="link-red" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+    </footer>
+
+</body>
+</html>
