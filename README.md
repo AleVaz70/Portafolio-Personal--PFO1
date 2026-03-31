@@ -4,7 +4,7 @@ Este proyecto es la **Práctica Formativa Obligatoria 1 (PFO1)** de la materia d
 Consiste en una landing page de portafolio personal desarrollada con HTML5 y CSS3, 
 que incluye secciones de presentación, proyectos, habilidades, películas favoritas y contacto.
 
-🌐 **URL publicada:** [agregar link de Vercel acá]
+🌐 **URL publicada:** https://portafolio-personal-pfo-1.vercel.app/
 
 ---
 
